@@ -1,0 +1,17 @@
+# Milk Collection Reconciliation – November 2026
+
+## Summary
+- Duplicate records removed: 9
+- Centre totals were calculated using litres × 1.03.
+- Plant totals were calculated using recorded weight in kg.
+
+## Key Findings
+1. C12 had the largest positive difference of approximately +1.33%.
+2. C14 had the second-largest positive difference of approximately +1.15%.
+3. C10 had the largest negative difference of approximately -0.89%.
+
+## Possible Reasons
+The operations notes mention a Route R4 collection disruption involving C12 and C14. A dock scale calibration issue was also reported on 20 November. Other operational issues included an AMCU failure at C04 and a system re-sync at C07. These are possible explanations and require further verification.
+
+## Conclusion
+The reconciliation highlights differences between centre collection records and plant receipts. The identified gaps should be reviewed with the relevant operations team before final confirmation.
