@@ -1,0 +1,66 @@
+date,analyser_id,action,done_by,note
+2026-08-03,A01,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-08-03,A02,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-08-03,A03,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-08-03,A04,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-08-03,A12,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-08-04,A05,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-08-04,A06,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-08-04,A07,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-08-04,A08,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-08-05,A09,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-08-05,A10,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-08-05,A11,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-08-06,A13,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-08-06,A14,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-08-19,A03,Printer roll holder replaced,Field team West,No effect on readings.
+2026-08-21,A06,Printer link fault reported,Field team West,Readings do not reach the slip printer; operator types them into billing by hand. Spare cable on order. No effect on readings.
+2026-09-05,A09,Sample tubing replaced,Field team East,Original tubing out of stock; local tubing fitted for now.
+2026-09-07,A01,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-09-07,A02,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-09-07,A03,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-09-07,A04,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-09-08,A05,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-09-08,A06,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-09-08,A07,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-09-08,A08,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-09-09,A09,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-09-09,A10,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-09-09,A11,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-09-10,A12,Calibration postponed,Field team East,Technician on leave. Rescheduled.
+2026-09-10,A13,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-09-10,A14,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-09-14,A05,Firmware update to v3.2,Vendor engineer,Pilot unit for the new firmware. Settings carried over automatically.
+2026-09-29,A10,Battery replaced,Field team East,Backup battery for power cuts.
+2026-10-05,A01,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-10-05,A02,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-10-05,A03,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-10-05,A04,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-10-06,A05,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-10-06,A06,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-10-06,A07,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-10-06,A08,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-10-07,A09,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-10-07,A10,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-10-07,A11,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-10-08,A12,Calibration postponed,Field team East,Reference milk set not available. Rescheduled.
+2026-10-08,A13,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-10-08,A14,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-10-08,A14,Display cleaned,Field team East,No effect on readings.
+2026-10-24,A09,Sensor chamber cleaned,Field team East,Heavy fat deposits in chamber and tubing. Original tubing refitted.
+2026-11-02,A01,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-11-02,A02,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-11-02,A03,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-11-02,A04,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-11-03,A05,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-11-03,A06,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-11-03,A07,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-11-03,A08,Calibration,Field team West,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-11-04,A09,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-11-04,A10,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-11-04,A11,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-11-05,A12,Calibration postponed,Field team East,Centre hall booked for a function. Rescheduled to December.
+2026-11-05,A13,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-11-05,A14,Calibration,Field team East,Calibrated with the cow-milk reference set. Fat and SNF within limits.
+2026-11-12,A01,Keypad replaced,Field team West,No effect on readings.
+2026-11-17,A08,Weighing scale checked,Field team West,Scale within limits.
